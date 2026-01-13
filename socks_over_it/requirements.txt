@@ -1,0 +1,9 @@
+# common
+python-dotenv
+
+# for vk transport
+vk-api  # Note: package name is vk-api, but import is vk_api
+
+# for tests
+pytest
+requests[socks]
