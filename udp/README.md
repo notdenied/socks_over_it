@@ -9,7 +9,7 @@ The code automatically loads environment variables from a `.env` file.
 Run the UDP server (typically on a remote machine):
 
 ```bash
-python3 udp/server.py
+python3 -m udp.server
 ```
 
 ### Client
@@ -17,7 +17,7 @@ python3 udp/server.py
 Run the client locally:
 
 ```bash
-python3 udp/client.py
+python3 -m udp.client
 ```
 
 ## Environment Variables
